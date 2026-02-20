@@ -1,0 +1,21 @@
+{
+  "name": "wikipedia-playwright-automation",
+  "version": "1.0.0",
+  "description": "Web UI automation suite for Wikipedia using Playwright",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:headed:search": "playwright test tests/navigation-workflow.spec.ts --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report"
+  },
+  "keywords": ["playwright", "automation", "wikipedia", "e2e"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
